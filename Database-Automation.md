@@ -8,6 +8,9 @@ Sentry provides a set of capabilities that interact with target database to extr
 ## Setup
 First thing we need to do is to set up _profile_ for each database connectivity we need.  To do that, we would add connection details in data file, like this:
 
+![database connectivity](https://github.com/mikeliucc/test-automation-tutorial/raw/master/doc/image/db-setup.png)
+
+Here, we have 3 distinct database profiles specified:
 
 
 
@@ -16,7 +19,7 @@ First thing we need to do is to set up _profile_ for each database connectivity 
 ***
 
 
-
+### TODO
 1)	Intro / Setup
 2)	Dynamic SQL / incorporate data variable
 3)	SELECT to inspect
