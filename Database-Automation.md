@@ -1,18 +1,40 @@
 # Database Automation
 
 ## Introduction
-Just to be clear: automation may or may not be related to testing.  Certainly test automation is greatly desired due to its myriad of benefits.  But automation can include tasks that provides no material value towards product quality or test coverage.  Depending on how the script is set up, Sentry can be used for just _automation_ or for test automation.
+Just to be clear: automation may or may not be related to testing.  Certainly test automation is 
+greatly desired due to its myriad of benefits.  But automation can include tasks that provides no 
+intrinsic value towards product quality or test coverage.  Depending on how the script is set up, 
+Sentry can be used for just _automation_ or for test automation.
 
-Sentry provides a set of capabilities that interact with target database to extract, manipulate and validate its data.  Speaking of database, we are referring only to RDBMS.  Sentry has other capabilities dealing with Mongo, which will be separately discussed.
+Sentry provides a set of capabilities that interact with target database to extract, manipulate and 
+validate its data.  Speaking of database, we are referring only to RDBMS.  Sentry has other 
+capabilities dealing with Mongo, which will be separately discussed.
 
 ## Setup
-First thing we need to do is to set up _profile_ for each database connectivity we need.  To do that, we would add connection details in data file, like this:
+First thing we need to do is to set up _profile_ for each database connectivity we need.  To do 
+that, we would add connection details in data file, like this:
 
-![database connectivity](https://github.com/mikeliucc/test-automation-tutorial/raw/master/doc/image/db-setup.png)
+![database connectivity](resources/db-setup.png)
 
 Here, we have 3 distinct database profiles specified:
+- `qapay01`
+- `ngpdb`
+- `isam`
 
+You can differentiate them by how these profile names are used as prefix to a set of data variables.  
+This is the approach in Sentry to create complex data grouping.  In this case, a database 
+connection profile consists a set of data variables with the same 'prefix':
 
+```
+<PROFILE>.type       = postgresql|mysql|sqlserver|oracle|db2|isam
+<PROFILE>.url        = jdbc:... ...
+<PROFILE>.user       = ...
+<PROFILE>.password   = ...
+<PROFILE>.automcommit= ...
+<PROFILE>.treatNullAs= ...
+```
+
+Check out [rdbms](https://confluence.ep.com/display/QA/rdbms) for more details.
 
 
 
