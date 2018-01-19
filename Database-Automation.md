@@ -12,6 +12,11 @@ First thing we need to do is to set up _profile_ for each database connectivity 
 
 
 
+
+***
+
+
+
 1)	Intro / Setup
 2)	Dynamic SQL / incorporate data variable
 3)	SELECT to inspect
