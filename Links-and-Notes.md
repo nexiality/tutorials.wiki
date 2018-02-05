@@ -5,4 +5,7 @@ emoji & smileys for github:
 convert confluence to github/md:
 * http://www.amnet.net.au/~ghannington/confluence/wikifier/rt/
 * https://domchristie.github.io/turndown/
+* https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables
+
+
 
